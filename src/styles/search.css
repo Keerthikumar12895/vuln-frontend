@@ -1,0 +1,408 @@
+.search-container { 
+  padding: 10px;
+ }
+
+.search-box {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  border-radius: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-color: #374151;
+  border-radius: 8px;
+}
+
+.search-box button {
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border-color:#bcbcbc;
+  border-radius: 8px;
+}
+
+/* AUTOSUGGEST */
+
+.autosuggest-box {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  z-index: 10;
+}
+
+.autosuggest-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.autosuggest-item:hover {
+  background: #f3f4f6;
+}
+
+/* RESULTS */
+
+.result-card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.severity {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.severity.high {
+  background: #fee2e2;
+  color: red;
+}
+
+.severity.medium {
+  background: #fef3c7;
+}
+
+.severity.low {
+  background: #d1fae5;
+}
+
+/* LOAD MORE */
+
+.load-more {
+  text-align: center;
+  padding: 20px;
+}
+.result-card {
+  border: 1px solid #ddd;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.result-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* DESCRIPTION */
+.description {
+  margin-top: 8px;
+  color: #555;
+}
+
+/* SEVERITY BADGES */
+.severity {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.severity-high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.severity-medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.severity-low {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.severity-unknown {
+  background: #e5e7eb;
+  color: #374151;
+}
+/* FILTER */
+.filter-bar {
+  margin: 10px 0;
+}
+
+.filter-btn {
+  margin-right: 8px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* COUNT */
+.count-text {
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+/* PAGINATION */
+.pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pagination button {
+  margin: 4px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.active-page {
+  background: #2563eb;
+  color: white;
+}
+.filter-bar {
+  margin: 10px 0;
+}
+
+.filter-btn {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+.pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pagination button {
+  margin: 4px;
+  padding: 6px 10px;
+}
+
+.active-page {
+  background: #2563eb;
+  color: white;
+}
+
+/* FILTER BAR */
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+}
+
+/* CHIP */
+.filter-chip {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+  background: #e5e7eb;
+}
+
+/* ACTIVE */
+.filter-chip.active {
+  color: white;
+  transform: scale(1.05);
+}
+
+/* COLORS */
+.filter-chip.critical.active {
+  background: #dc2626;
+}
+
+.filter-chip.high.active {
+  background: #ef4444;
+}
+
+.filter-chip.medium.active {
+  background: #f59e0b;
+}
+
+.filter-chip.low.active {
+  background: #10b981;
+}
+
+.filter-chip.all.active {
+  background: #2563eb;
+}
+/* STICKY SEARCH */
+.sticky-search {
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+  padding-bottom: 10px;
+}
+
+/* HISTORY */
+.history {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.history span {
+  background: #eee;
+  padding: 4px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* SORT */
+.sort-bar {
+  margin: 10px 0;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+.pagination .active-page {
+  background: #2563eb;
+  color: white;
+}
+
+/* RESULT CARD */
+.result-card {
+  padding: 16px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.result-card:hover {
+  transform: translateY(-2px);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* CVE ID */
+.cve-id {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* DESCRIPTION */
+.description {
+  margin: 10px 0;
+  color: #555;
+}
+
+/* FOOTER */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+/* SEVERITY COLORS */
+.severity-critical { background: #dc2626; color: #fff; padding: 4px 8px; border-radius: 6px; }
+.severity-high { background: #ef4444; color: #fff; padding: 4px 8px; border-radius: 6px; }
+.severity-medium { background: #f59e0b; color: #fff; padding: 4px 8px; border-radius: 6px; }
+.severity-low { background: #10b981; color: #fff; padding: 4px 8px; border-radius: 6px; }
+.severity-unknown { background: #6b7280; color: #fff; padding: 4px 8px; border-radius: 6px; }
+
+/* CVSS */
+.cvss-critical { color: #dc2626; font-weight: bold; }
+.cvss-high { color: #ef4444; font-weight: bold; }
+.cvss-medium { color: #f59e0b; font-weight: bold; }
+.cvss-low { color: #10b981; font-weight: bold; }
+.cvss-unknown { color: #6b7280; }
+
+/* HIGHLIGHT */
+mark {
+  background: linear-gradient(90deg, #fde047, #facc15);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.loader {
+  margin: 20px auto;
+  border: 4px solid #eee;
+  border-top: 4px solid #2563eb;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+.sort-bar {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.sort-bar select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.pagination .active-page {
+  background: #2563eb;
+  color: white;
+}

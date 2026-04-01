@@ -1,0 +1,126 @@
+/* FULL SCREEN BACKGROUND */
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+              url("/assets/cyber_risk.webp") no-repeat center center/cover;
+  color: #fff;
+}
+
+/* LEFT PANEL */
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.login-left h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.login-left p {
+  font-size: 16px;
+  color: #d1d5db;
+  max-width: 400px;
+}
+
+/* LOGIN CARD */
+.login-card {
+  width: 380px;
+  margin: auto;
+  margin-right: 80px;
+  padding: 40px;
+  border-radius: 12px;
+
+  /* GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* TITLE */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.input-group input::placeholder {
+  color: #ccc;
+}
+
+/* BUTTON */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+  color: white;
+
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #1d4ed8, #0891b2);
+}
+
+/* ERROR */
+.login-error {
+  background: rgba(255, 0, 0, 0.2);
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .login-wrapper {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .login-left {
+    display: none;
+  }
+
+  .login-card {
+    margin: auto;
+  }
+}
+
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+
+  background: 
+    linear-gradient(rgba(31, 4, 83, 0.7), rgba(78, 46, 46, 0.85)),
+    url("/public/assets/cyber\ risk\ banner.webp") no-repeat center center / cover;
+
+  color: #fff;
+}
